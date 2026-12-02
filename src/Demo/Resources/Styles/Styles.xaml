@@ -669,7 +669,7 @@
 	<Style TargetType="dpcontrols:PlusButton" ApplyToDerivedTypes="True" BasedOn="{StaticResource PlusButtonBaseStyle}"/>
 
 	<Style TargetType="dpcontrols:StepperLabel" ApplyToDerivedTypes="True" BasedOn="{StaticResource LabelBaseStyle}" x:Key="StepperLabelBaseStyle">
-		<Setter Property="WidthRequest" Value="30"/>
+		<Setter Property="MinimumWidthRequest" Value="30"/>
 	</Style>
 	<Style TargetType="dpcontrols:StepperLabel" ApplyToDerivedTypes="True" BasedOn="{StaticResource StepperLabelBaseStyle}"/>
 
