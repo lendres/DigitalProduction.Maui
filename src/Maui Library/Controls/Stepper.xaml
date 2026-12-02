@@ -6,7 +6,7 @@
 	xmlns:dpcontrols="clr-namespace:DigitalProduction.Maui.Controls"
 	xmlns:resources="clr-namespace:DigitalProduction.Maui.Resources"
 	x:Class="DigitalProduction.Maui.Controls.Stepper">
-	<Grid ColumnDefinitions="auto,auto,auto">
+	<Grid ColumnDefinitions="auto,auto,auto" ColumnSpacing="6">
 		<dpcontrols:MinusButton
 			Grid.Column="0"
 			x:Name="MinusButton"
