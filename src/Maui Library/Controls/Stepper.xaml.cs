@@ -189,7 +189,7 @@ public partial class Stepper : ContentView
 
 	#region Events
  
-    private void OnMinusButtonClicked(object sender, EventArgs eventArgs)
+    private void OnMinusButtonClicked(object? sender, EventArgs eventArgs)
     {
         Value -= Increment;
 		BoundValue();
@@ -197,7 +197,7 @@ public partial class Stepper : ContentView
 		UpdateButtonEnabled();
     }
  
-    private void OnPlusButtonClicked(object sender, EventArgs eventArgs)
+    private void OnPlusButtonClicked(object? sender, EventArgs eventArgs)
     {
         Value += Increment;
 		BoundValue();
