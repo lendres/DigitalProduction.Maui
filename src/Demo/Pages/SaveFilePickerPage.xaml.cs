@@ -19,7 +19,7 @@ public partial class SaveFilePickerPage : BasePage<SaveFilePickerPageViewModel>
 		InitializeComponent();
 	}
 
-	async void OnBrowseWithDefaultFile(object sender, EventArgs eventArgs)
+	async void OnBrowseWithDefaultFile(object? sender, EventArgs eventArgs)
 	{
 		PickOptions pickOptions	= new() { FileTypes=CreateFilePickerFileType() };
 		string? result          = await _saveFilePicker.PickAsync(pickOptions, "New File Name.txt");
@@ -30,7 +30,7 @@ public partial class SaveFilePickerPage : BasePage<SaveFilePickerPageViewModel>
 		}
 	}
 
-	async void OnBrowseWithOutDefaultFile(object sender, EventArgs eventArgs)
+	async void OnBrowseWithOutDefaultFile(object? sender, EventArgs eventArgs)
 	{
 		PickOptions pickOptions	= new() { FileTypes=CreateFilePickerFileType() };
 		string? result          = await _saveFilePicker.PickAsync(pickOptions);
@@ -45,10 +45,10 @@ public partial class SaveFilePickerPage : BasePage<SaveFilePickerPageViewModel>
 	{
 		return new FilePickerFileType(new Dictionary<DevicePlatform, IEnumerable<string>>
 		{
-			{ DevicePlatform.iOS, ["public.plain-text", "public.text"] },
-			{ DevicePlatform.macOS, ["public.plain-text", "public.text"] },
-			{ DevicePlatform.Android, ["text/plain"] },
-			{ DevicePlatform.WinUI, [".txt", ".text"] },
+			{ DevicePlatform.iOS, (string[])["public.plain-text", "public.text"] },
+			{ DevicePlatform.macOS, (string[])["public.plain-text", "public.text"] },
+			{ DevicePlatform.Android, (string[])["text/plain"] },
+			{ DevicePlatform.WinUI, (string[])[".txt", ".text"] },
 		});
 	}
 }
